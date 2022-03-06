@@ -9,8 +9,8 @@ Movement - W/A/S/D or arrow keys
 Attacking - Left click
 
 ## Collectibles
-You can restore health by eating mushrooms scattered around the map.
-By defeating enemy frogs, you can gain XP.
+You can restore health by eating mushrooms which have a chance of being dropped when you kill frogs.
+By defeating enemy frogs, you also gain XP.
 
 ## Upgrades
-If you have enough XP, you can go to the fox statue to give your fox a permanent speed boost.
+If you have enough XP, you can go to the fox statue to give your fox a permanent speed boost, as long as another fox hasn't beaten you to it!
